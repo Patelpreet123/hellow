@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Level 2 - Responsive Frameworks</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.16.24/dist/css/uikit.min.css" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav class="adaptive-navigation-drawer" id="primaryNavigationDrawer">
+    <div class="drawer-header-brand">System Panel</div>
+    <ul class="drawer-link-collection">
+        <li><a href="#" class="drawer-anchor-node">Operations</a></li>
+        <li><a href="#" class="drawer-anchor-node">Metrics</a></li>
+        <li><a href="#" class="drawer-anchor-node">Configuration</a></li>
+    </ul>
+</nav>
+
+<div class="viewport-canvas-wrapper" id="mainCanvasWrapper">
+    <header class="canvas-header-landmark">
+        <button class="drawer-toggle-trigger" id="navigationExpanderAction">
+            <span class="trigger-line-segment"></span>
+            <span class="trigger-line-segment"></span>
+            <span class="trigger-line-segment"></span>
+        </button>
+        <span class="header-brand-label">Responsive Ecosystem</span>
+    </header>
+
+    <div class="structural-dual-layout">
+        <aside class="contextual-sidebar-node">
+            <h3 class="sidebar-headline">Module Matrix</h3>
+            <p class="sidebar-text-content">Supplemental interface parameters and secondary action bindings are situated within this contextual viewport pane.</p>
+        </aside>
+        
+        <main class="primary-data-container">
+            <section class="framework-integration-segment mb-5">
+                <h2 class="segment-primary-heading mb-4">Identity Profile Configuration</h2>
+                <div class="uk-card uk-card-default customized-identity-card">
+                    <div class="uk-card-media-top image-aspect-wrapper">
+                        <img src="https://picsum.photos/600/300?random=1" alt="Profile Architecture" class="cover-asset-node">
+                    </div>
+                    <div class="uk-card-body content-padding-node">
+                        <h3 class="uk-card-title distinct-profile-name">Devin North</h3>
+                        <p class="localized-biography-snippet">Specializing in fluid layout transitions and asynchronous state management. Based in the Pacific Northwest engineering hub.</p>
+                    </div>
+                    <div class="uk-card-footer interaction-footer-node">
+                        <button class="uk-button uk-button-text bespoke-action-trigger">Establish Connection</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="grid-structural-segment">
+                <h2 class="segment-primary-heading mb-4">Fluid Metric Distribution</h2>
+                <div class="container-fluid p-0">
+                    <div class="row g-4">
+                        <div class="col-12 col-lg-4">
+                            <div class="metric-block-node">
+                                <h4 class="metric-label-text">Bandwidth</h4>
+                                <p class="metric-value-display">89%</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <div class="metric-block-node">
+                                <h4 class="metric-label-text">Ping</h4>
+                                <p class="metric-value-display">14ms</p>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-4">
+                            <div class="metric-block-node">
+                                <h4 class="metric-label-text">Uptime</h4>
+                                <p class="metric-value-display">99.9%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/uikit@3.16.24/dist/js/uikit.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="logic.js"></script>
+</body>
+</html>
